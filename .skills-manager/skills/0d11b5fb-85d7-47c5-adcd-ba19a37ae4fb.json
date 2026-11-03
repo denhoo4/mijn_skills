@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0d11b5fb-85d7-47c5-adcd-ba19a37ae4fb",
+  "path": "azure-speech",
+  "path_key": "azure-speech",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "microsoftdocs/agent-skills/azure-speech",
+    "subpath": "skills/azure-speech",
+    "branch": null
+  }
+}
